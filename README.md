@@ -1,14 +1,12 @@
-# Hi, I'm learning backend development
+# Hi there
 
-I'm a university student focused on backend development and software engineering fundamentals.
+I'm focused on backend development and software engineering fundamentals
 
-Currently learning:
-- Python backend development
+Currently working with:
+- Python
 - Flask
-- SQL and relational databases
-- HTTP and Web fundamentals
-- API design basics
-- Git and project structure
+- SQL
+- Git
+- Web fundamentals
 
-Most of my repositories are educational projects and university coursework.
-I use GitHub to track my learning progress and improve project structure over time.
+This GitHub contains my backend projects, university work and learning progress
