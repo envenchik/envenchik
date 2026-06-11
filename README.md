@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm learning backend development
 
-<!--
-**envenchik/envenchik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a university student focused on backend development and software engineering fundamentals.
 
-Here are some ideas to get you started:
+Currently learning:
+- Python backend development
+- Flask
+- SQL and relational databases
+- HTTP and Web fundamentals
+- API design basics
+- Git and project structure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my repositories are educational projects and university coursework.
+I use GitHub to track my learning progress and improve project structure over time.
